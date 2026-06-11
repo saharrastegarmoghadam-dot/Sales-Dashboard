@@ -1,88 +1,125 @@
 # 📊 Sales Dashboard Project
 
-## 📌 Description
+## 📌 Project Overview
 
-This project analyzes sales data using Python, Pandas, and Matplotlib. The goal is to explore business performance by examining sales trends, top-performing products, and regional sales distribution.
+This project analyzes sales data using Python and data visualization techniques. The goal is to identify sales trends, evaluate product performance, and generate business insights from sales data.
 
-## 🛠️ Tools Used
+---
+
+## 📊 Key Insights
+
+- Total Sales: 1400
+- Average Sales: 233.33
+- Orange generated the highest total sales.
+- Sales were distributed across multiple regions.
+- Monthly sales trends were visualized to identify performance patterns.
+
+---
+
+## 📈 Analysis Performed
+
+- Total sales calculation
+- Average sales analysis
+- Product performance analysis
+- Regional sales analysis
+- Monthly sales trend analysis
+- Data visualization using charts
+
+---
+
+## 🛠️ Technologies Used
 
 - Python
 - Pandas
 - Matplotlib
-- CSV Data Files
+
+---
+
+## 📂 Dataset
+
+The dataset contains sales transaction information including:
+
+- Product
+- Date
+- Sales
+- Region
+
+---
 
 ## 📁 Project Structure
 
 ```text
-sales-dashboard/
-│
+Sales Dashboard/
 ├── main.py
 ├── sales.csv
-└── README.md
+├── README.md
 ```
 
-## 📊 Features
-
-- Load sales data from a CSV file
-- Clean and prepare data for analysis
-- Calculate total sales
-- Identify top-selling products
-- Analyze sales by region
-- Create visualizations and charts
-- Generate business insights from data
-
-## 📈 Analysis Performed
-
-This project includes:
-
-- Total sales analysis
-- Product performance analysis
-- Regional sales analysis
-- Data visualization using charts
+---
 
 ## 🚀 How to Run
 
-1. Install required libraries:
+### Install Required Libraries
 
 ```bash
 pip install pandas matplotlib
 ```
 
-2. Run the project:
+### Run the Project
 
 ```bash
 python3 main.py
 ```
 
-## 📊 Example Insights
+---
 
-The dashboard can help answer questions such as:
+## 📊 Visualizations
 
-- Which products generate the highest sales?
-- Which regions perform best?
-- What are the overall sales trends?
-- How is sales performance distributed across products?
+The project includes:
 
-## 💡 Skills Demonstrated
+- Sales by Product chart
+- Sales by Region chart
+- Monthly Sales Trend chart
 
-- Data Cleaning
+---
+
+## 🎯 Business Value
+
+This analysis helps businesses:
+
+- Monitor sales performance
+- Identify top-performing products
+- Compare sales across regions
+- Track sales trends over time
+- Support data-driven decision making
+
+---
+
+## 📌 Skills Demonstrated
+
 - Data Analysis
 - Data Visualization
-- Business Intelligence
+- Business Reporting
 - Python Programming
-- Pandas
-- Problem Solving
+- Pandas Data Analysis
+- Data Storytelling
 
-## 🎯 What I Learned
+---
+
+## 💡 What I Learned
 
 Through this project, I learned how to:
 
-- Work with real-world business data
-- Clean and prepare datasets for analysis
-- Use Pandas for data manipulation
-- Create visualizations with Matplotlib
-- Extract meaningful insights from sales data
+- Analyze sales datasets using Python
+- Calculate key business metrics
+- Create meaningful visualizations
+- Identify trends and patterns in sales data
+- Present insights in a clear and actionable way
 
-## 👨‍💻 Author
+---
 
-Sahar Rastegar Moghaddam
+## 👩‍💻 Author
+
+**Sahar Rastegar Moghaddam**
+
+Data Analysis Portfolio Project
