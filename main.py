@@ -1,23 +1,45 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
+# Load data
 df = pd.read_csv("sales.csv")
 
+# Display first rows
 print(df.head())
-df = df.dropna()
-print("Total Sales:", df["Sales"].sum())
-top_products = df.groupby("Product")["Sales"].sum().sort_values(ascending=False)
 
+# Total Sales
+print("\nTotal Sales:")
+print(df["Sales"].sum())
+
+# Average Sales
+print("\nAverage Sales:")
+print(df["Sales"].mean())
+
+# Top Products
 print("\nTop Products:")
-print(top_products.head(5))
-df["Date"] = pd.to_datetime(df["Date"])
-monthly_sales = df.groupby(df["Date"].dt.to_period("M"))["Sales"].sum()
+print(df.groupby("Product")["Sales"].sum().sort_values(ascending=False))
 
-monthly_sales.plot(kind="line", figsize=(10,5))
-plt.title("Monthly Sales Trend")
+# Sales by Product Chart
+df.groupby("Product")["Sales"].sum().plot(kind="bar")
+plt.title("Sales by Product")
+plt.xlabel("Product")
+plt.ylabel("Total Sales")
 plt.show()
-region_sales = df.groupby("Region")["Sales"].sum()
 
-region_sales.plot(kind="bar", figsize=(8,5))
+# Sales by Region Chart
+df.groupby("Region")["Sales"].sum().plot(kind="bar")
 plt.title("Sales by Region")
+plt.xlabel("Region")
+plt.ylabel("Total Sales")
+plt.show()
+
+# Monthly Sales Trend
+df["Date"] = pd.to_datetime(df["Date"])
+
+monthly_sales = df.groupby(df["Date"].dt.month)["Sales"].sum()
+
+monthly_sales.plot(kind="line", marker="o")
+plt.title("Monthly Sales Trend")
+plt.xlabel("Month")
+plt.ylabel("Sales")
 plt.show()

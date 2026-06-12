@@ -8,11 +8,11 @@ This project analyzes sales data using Python and data visualization techniques.
 
 ## 📊 Key Insights
 
-- Total Sales: 1400
-- Average Sales: 233.33
-- Orange generated the highest total sales.
-- Sales were distributed across multiple regions.
-- Monthly sales trends were visualized to identify performance patterns.
+- Total Sales reached 1,400 across all transactions.
+- Orange was the highest-performing product by total sales.
+- Sales were generated across multiple regions, including the USA, Canada, and the UK.
+- Monthly sales trends helped identify changes in sales performance over time.
+- Product-level analysis highlighted the strongest revenue contributors.
 
 ---
 
@@ -80,6 +80,14 @@ The project includes:
 - Sales by Product chart
 - Sales by Region chart
 - Monthly Sales Trend chart
+
+---
+
+## 📷 Dashboard Preview
+
+Sales analysis visualizations generated using Python and Matplotlib.
+
+*Add screenshots of your charts here.*
 
 ---
 
